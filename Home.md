@@ -4,3 +4,5 @@
 * [Cypress report:cypress-allure-plugin](https://github.com/Shelex/cypress-allure-plugin)
 * [Basic workshop](https://github.com/bahmutov/cypress-workshop-basics)
 * [Various recipes for testing common scenarios with Cypress](https://github.com/cypress-io/cypress-example-recipes)
+* [End-to-end Testing with Cypress.io](https://docs.cypress.io/examples/workshop)
+* [Cypress Workshops](https://cypress.tips/workshops)
